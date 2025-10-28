@@ -1,0 +1,6 @@
+# Ignora o diretório de binários
+/bin/
+
+# Ignora arquivos de objeto (se forem criados fora do /bin/)
+*.o
+*.exe
